@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahulat - Trusted Providers</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ <nav class="navbar navbar-expand-lg bg-white sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand logo" href="index.html">
+                <i class="bi bi-house-heart-fill"></i>
+                Sahu<span>lat</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="provider.html">Services</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="profile.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="booking.html">Help</a>
+                    </li>
+                
+                </ul>
+
+                <div class="nav-right">
+                    <button class="language-btn">EN | اردو</button>
+
+                    <a href="#" class="user-icon">
+                        <i class="bi bi-person-fill"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+<main>
+    <section class="page-hero">
+        <div class="container">
+            <a class="back-link" href="profile.html">
+                <i class="bi bi-arrow-left"></i> back to profile
+            </a> <br> <br> <br>
+            <h1>Book Your Service</h1>
+            <p>Fill in your details to request a service.</p>
+        </div>
+    </section>
+
+    <section class="content">
+        <div class="container">
+            <div class="booking-form">
+                <h2>Booking Details</h2>
+                <p>Please provide your information below.</p>
+
+                <form action="#" method="get">
+
+                    <label for="name">Full Name</label>
+                    <input class="field" type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address</label>
+                    <input class="field" type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input class="field" type="tel" id="phone" name="phone" placeholder="03XXXXXXXXX" required>
+
+                    <label for="service">Select Service</label>
+                    <select class="field" id="service" name="service" required>
+                        <option value="">Choose a service</option>
+                        <option>Electrician</option>
+                        <option>Home Cleaning</option>
+                        <option>Plumbing</option>
+                        <option>General Physician</option>
+                        <option>Home Tutor</option>
+                    </select>
+
+                    <label for="date">Booking Date</label>
+                    <input class="field" type="date" id="date" name="date" required>
+
+                    <label for="area">Your Area</label>
+                    <select class="field" id="area" name="area" required>
+                        <option value="">Select your area</option>
+                        <option>North Nazimabad</option>
+                        <option>Gulshan</option>
+                        <option>Clifton</option>
+                        <option>DHA</option>
+                        <option>PECHS</option>
+                    </select>
+
+                    <label for="address">Complete Address</label>
+                    <textarea class="field" id="address" name="address" rows="4" placeholder="Enter your complete address" required></textarea>
+
+                    <label for="message">Additional Message</label>
+                    <textarea class="field" id="message" name="message" rows="3" placeholder="Any special instructions?"></textarea>
+
+                    <button type="submit" class="booking-submit">Confirm Booking</button>
+
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+<footer id="footer">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-4">
+                    <a href="index.html" class="footer-logo">
+                        <i class="bi bi-house-heart-fill"></i> Sahulat
+                    </a>
+
+                    <p>One app for everyday services.</p>
+                    <small>© 2026 Sahulat. All rights reserved.</small>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6>Quick Links</h6>
+                    <a href="index.html">Home</a>
+                    <a href="providers.html">Services</a>
+                    <a href="index.html#about">About</a>
+                    <a href="#footer">Help</a>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h6>Services</h6>
+                    <a href="providers.html">Home Services</a>
+                    <a href="providers.html">Health</a>
+                    <a href="providers.html">Bills & Top-ups</a>
+                    <a href="providers.html">Education</a>
+                </div>
+
+                <div class="col-12 col-md-3">
+                    <h6>Follow Us</h6>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr>
+            <div class="footer-bottom">
+                <span>Privacy Policy | Terms of Service</span>
+            </div>
+
+        </div>
+    </footer>
+
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
